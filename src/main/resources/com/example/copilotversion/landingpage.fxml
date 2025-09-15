@@ -1,0 +1,9 @@
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<VBox alignment="CENTER" spacing="20" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.copilotversion.Controllers.LandingPageController">
+    <Label text="Welcome to the App!" />
+    <Button text="Login" onAction="#login" />
+    <Button text="Register" onAction="#signUp" />
+</VBox>
